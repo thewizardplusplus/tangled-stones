@@ -10,6 +10,7 @@ file = {
   "window.lua",
   "physics.lua",
   "ui.lua",
+  "constants/icons.lua",
   "models/stats.lua",
   "models/gamesettings.lua",
   "models/rectangle.lua",
