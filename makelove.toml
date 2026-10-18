@@ -1,7 +1,17 @@
 name = "tangled-stones"
 love_files = ["::git-ls-tree::"] # all files tracked by git
-default_targets = ["win64", "macos", "appimage"]
+default_targets = ["win64", "macos", "appimage", "lovejs"]
 build_directory = "builds"
+
+[hooks]
+postbuild = [
+  """ \
+  python3 \
+    -m tools.patch_lovejs_fullscreen \
+    --mode fill \
+    "{build_directory}/lovejs/tangled-stones-lovejs.zip"
+  """,
+]
 
 [windows]
 [windows.archive_files]
