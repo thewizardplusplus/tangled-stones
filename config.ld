@@ -12,6 +12,7 @@ file = {
   "ui.lua",
   "constants/icons.lua",
   "models/stats.lua",
+  "models/statsgroup.lua",
   "models/gamesettings.lua",
   "models/selection.lua",
   "models/uiupdate.lua",
